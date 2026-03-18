@@ -1,0 +1,116 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #000000;
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px 20px;
+    border-bottom: 1px solid #333;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #ff6600;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #ccc;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff6600;
+}
+
+section {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    border-bottom: 1px solid #222;
+}
+
+h2 {
+    color: #ff6600;
+    margin-bottom: 30px;
+}
+
+.slider-ps {
+    background-color: #111;
+    padding: 40px;
+    text-align: center;
+    border-radius: 10px;
+    color: #aaa;
+}
+
+.advantages {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.advantage {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+ol {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+.portfolio-ps {
+    background: #111;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-left: 5px solid #ff6600;
+    border-radius: 0 10px 10px 0;
+}
+
+button {
+    background-color: #ff6600;
+    color: black;
+    font-weight: bold;
+    font-size: 1.2rem;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: #ff8533;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    background-color: #0a0a0a;
+    color: #888;
+}
